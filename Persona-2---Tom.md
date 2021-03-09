@@ -1,4 +1,4 @@
 Persona 2<br>
 ### Tom, a professional game player. <br>
-Tom, age 31, a professional gamer. Tom likes to compete and passionate about winning in big Esports competitions. He has over 8 years of experience playing games and practice every day. He prefers desktop games and believes he has a natural talent. He already has a couple of big titles. Tom participates in at least 5 online/offline competitions each month.
+Tom, age 31, a professional gamer. Tom likes to compete and passionate about winning in big Esports competitions. He has over 8 years of experience playing games and practice every day. He prefers desktop games and believes he has a natural talent. He already has a couple of big titles. Tom participates in at least 5 online/offline competitions each month. <br>
 Tom always looks for friends who are online before starting a game. He likes to talk about games, discuss Esports news and competitions. Tom is particularly interested in using the Budokai to find upcoming competitions and Esports-related events.
