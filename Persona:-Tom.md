@@ -8,4 +8,4 @@ Tom enters the Budokai website and sees various upcoming events. Since he knows 
 User Stories:<br>
 1. As a gamer, I want to be able to search for a specific tournament and filter it by date.
 2. As a gamer, I want to be able to see an entry price.
-3. As a gamer, I want to be able to easily find enrollment instructions.
+3. As a potential tournament participant, I want to be able to easily find enrollment instructions.
