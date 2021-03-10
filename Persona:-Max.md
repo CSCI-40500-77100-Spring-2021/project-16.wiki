@@ -7,7 +7,7 @@ Max is trying to organize a Super Smash Bro Tournament. In order to organize a t
 * As a tournament organizer, I want to be able to see the number of people interested in the tournament to plan out logistics.
 * As a tournament organizer, I want to be able to stop people from entering the tournament to make sure that we can play the tournament.
 
-Max is also trying to get in contact with various organizations for sponsorship and networking opportunities. Max needs equipment and money to ensure that his event runs smoothly. Max would also like to be transparent with his competitors and fellow organizers as to who is assisting. Max needs a way to promote these organizations in a way that doesn't hide anything from the other people involved with these tournaments.
+Max is also trying to get in contact with various organizations for sponsorship and networking opportunities. Max needs equipment and money to ensure that his event runs smoothly. Max would also like to be transparent with his competitors and fellow organizers as to who is assisting. Max needs a way to promote these organizations in a way that doesn't hide anything from the other people involved with these tournaments. Max would need a like button and get the number of users that are going to the tournament in order to get numbers related to engagement. This would differ from his previous method of using Facebook because he has an easier way to promote himself to companies.
 
 * As a tournament organizer, I would like to be able to easily communicate with other industry members such as team managers.
 * As a tournament organizer, I need a way to let organizations know how much we need in terms of equipment and money.
