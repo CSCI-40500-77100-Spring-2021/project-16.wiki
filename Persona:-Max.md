@@ -2,3 +2,6 @@ Max is an esports tournament organizer based in New York City. He hosts a weekly
 
 Scenario: 
 Max is trying to organize a Super Smash Bro Tournament. In order to organize a tournament, Max needs to get the message out that there is going to be a tournament at his local gaming shop. Max needs to determine the number of people that would want to come to the tournament in order to see if hosting one would be possible. Max wants to try to get a better idea of who is playing in the tournament. As Max wants to make this tournament fun for everybody. Max would like a way to control the capacity of the tournament. Normally he would get the word out through a message from his business's Facebook page.    
+As a tournament organizer, I want to be able to advertise my tournament to people that are interested in watching and playing in a local tournament.
+As a tournament organizer, I want to be able to see the number of people interested in the tournament to plan out logistics.
+As a tournament organizer, I want to be able to stop people from entering the tournament to make sure that we can play the tournament.
