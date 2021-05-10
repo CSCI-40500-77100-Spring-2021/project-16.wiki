@@ -2,11 +2,12 @@
 the Events microservice hosted on AWS and implemented using serverless AWS Lambda functions.
 It consists of REST API (API Gateway), several serverless functions(AWS Lambda), and database(DynamoDB).<br/>
 ![](https://cdn.discordapp.com/attachments/805944777954164757/841445825811841054/budokai.jpg)
-##Create event
-method: POST
-request endpoint: budokai.karmazin.me/events/create_event
-payload structure:
 
+##Create event <br>
+method: POST <br>
+request endpoint: `budokai.karmazin.me/events/create_event` <br>
+payload structure:
+``` js
 {
   "game":"Smash",
   "hostName":"Game Store",
@@ -21,10 +22,13 @@ payload structure:
   "likes": "0",
   "prize": "$100"
 }
-##Get 1 event by ID
-method: GET
-request endpoint + parameter: budokai.karmazin.me/events/get_event?id=EVENT_ID
+```
 
-##Get events
-method: GET
-request endpoint: budokai.karmazin.me/events/get_events *parameters are not required
+##Get 1 event by ID<br>
+method: GET <br>
+request endpoint + parameter: `budokai.karmazin.me/events/get_event?id=EVENT_ID`
+
+##Get events <br>
+method: GET <br>
+request endpoint: `budokai.karmazin.me/events/get_events`
+*parameters are not required
