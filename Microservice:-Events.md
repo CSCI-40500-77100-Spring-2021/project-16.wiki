@@ -2,6 +2,11 @@
 the Events microservice hosted on AWS and implemented using serverless AWS Lambda functions.
 It consists of REST API (API Gateway), several serverless functions(AWS Lambda), and database(DynamoDB).<br/>
 ![](https://cdn.discordapp.com/attachments/805944777954164757/841445825811841054/budokai.jpg)
+Description of Microservice: <br/>
+They manage there own data so its self-contained, users can add new events and can see one or all of the events.<br/>
+The microservice is independently deployable if ,you need more versions of this microservice you can do that<br/>
+This services messages each other asynchronously each function works separately and you can call the event at the same time<br/>
+the microservice will process it all<br/> 
 
 ##Create event <br>
 method: POST <br>
