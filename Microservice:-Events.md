@@ -1,14 +1,16 @@
 ###  **Microservice:** Events
-the Events microservice hosted on AWS and implemented using serverless AWS Lambda functions.
-It consists of REST API (API Gateway), several serverless functions(AWS Lambda), and database(DynamoDB).<br/>
+The events microservice hosted on AWS and implemented using serverless AWS Lambda functions.
+It consists of REST API (API Gateway), several serverless functions(AWS Lambda), and a database(DynamoDB).<br/>
 ![](https://cdn.discordapp.com/attachments/805944777954164757/841445825811841054/budokai.jpg)
-Description of Microservice: <br/>
-They manage there own data so its self-contained, users can add new events and can see one or all of the events.<br/>
-The microservice is independently deployable if ,you need more versions of this microservice you can do that<br/>
-This services messages each other asynchronously each function works separately and you can call the event at the same time<br/>
-the microservice will process it all<br/> 
+**Description of Microservice:** <br/>
+Lambda functions manage their own data so it's self-contained. users can add new events and can see one or all of the events.<br/>
+The microservice is independently deployable if, you need more versions of this microservice you can do that<br/>
+Our microservice works asynchronously each function works separately and the execution of one function doesn't wait until another function finish. You can trigger 2 functions at the same time, the microservice will process it all<br/> 
+<br>
+**How the service should be called** <br/>
+The service calls from our application using HTTP requests: POST and GET. Below is a description and requirements of microservice HTTP requests:<br>
 
-##Create event <br>
+**Create event**, calls on "add new event" form submission <br>
 method: POST <br>
 request endpoint: `budokai.karmazin.me/events/create_event` <br>
 payload structure:
@@ -29,11 +31,13 @@ payload structure:
 }
 ```
 
-##Get 1 event by ID<br>
+**Get event by ID**, calls to display a specific event<br>
 method: GET <br>
-request endpoint + parameter: `budokai.karmazin.me/events/get_event?id=EVENT_ID`
+request endpoint + parameter: `budokai.karmazin.me/events/get_event?id=EVENT_ID`<br>
+response will consist of event information: game, hostName, eventDate, price, time, address, registration, description, stream, type, likes, prize.
 
-##Get events <br>
+**Get events**, calls to display all events <br>
 method: GET <br>
-request endpoint: `budokai.karmazin.me/events/get_events`
-*parameters are not required
+request endpoint: `budokai.karmazin.me/events/get_events`<br>
+*parameters are not required <br>
+response will consist of all events with corresponding information
