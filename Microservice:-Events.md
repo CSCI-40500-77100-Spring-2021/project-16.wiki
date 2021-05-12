@@ -4,7 +4,7 @@ It consists of REST API (API Gateway), several serverless functions(AWS Lambda),
 ![](https://cdn.discordapp.com/attachments/805944777954164757/841445825811841054/budokai.jpg)
 **Description of Microservice:** <br/>
 Lambda functions manage their own data so it's self-contained. users can add new events and can see one or all of the events.<br/>
-The microservice is independently deployable if, you need more versions of this microservice you can do that<br/>
+The microservice is independently deployable, we used a serverless framework as a deployment tool. And if we need to redeploy this microservice it won’t affect other microservices. The microservice is implementation-independent as well. We used Node JS but if decide to use a different language for another microservice it won't affect others<br/>
 Our microservice works asynchronously each function works separately and the execution of one function doesn't wait until another function finish. You can trigger 2 functions at the same time, the microservice will process it all<br/> 
 <br>
 **How the service should be called** <br/>
