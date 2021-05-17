@@ -6,10 +6,12 @@ If you create a Budokai account, you must provide a username and password. The u
 We collect the content you submit to the Services. Your content may include text, images, or links.
 
 <h4>We use this information about you to:</h4>
-Provide, maintain, and improve the service
-Research and develop new services
-Help protect the safety of our users, which can be enforcing our Terms of Service
-In the future, we can personalize the service toward the user based on profile.
+<ul>
+<l1>Provide, maintain, and improve the service</l1>
+<li>Research and develop new services</l1>
+<li>Help protect the safety of our users, which can be enforcing our Terms of Service</l1>
+<li>In the future, we can personalize the service toward the user based on profile.</l1>
+</ul>
 Information Collected by third parties: 
 Budokai will display some linked content via embeds. Like Twitch and Discord. Budokai will be able to load Twitch directly from this site so you don’t have to leave Budokai to see it. Budokai does not control how third-party services collect data when they serve you their content directly via embeds. Embedded is not covered by this privacy policy. 
 
