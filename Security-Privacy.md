@@ -1,11 +1,11 @@
 We decided to make a terms-of-service document that outlined how personal and sensitive information about users is collected, stored and managed<br>
 <h1>What information collect</h1>
 <h3>Account Information:</h3> 
-If you create a Budokai account, you must provide a username and password. The username is public<br>. The password and other personal account information like bio, profile, ranks in games are also stored. We will also store your user account preferences and settings.<br> 
-Content You Submit: 
-We collect the content you submit to the Services. Your content may include text, images or links.
+If you create a Budokai account, you must provide a username and password. The username is public.<br> The password and other personal account information like bio, profile, ranks in games are also stored. We will also store your user account preferences and settings.<br> 
+<h3>Content You Submit:</h3> 
+We collect the content you submit to the Services. Your content may include text, images, or links.
 
-We use this information about you to:
+<h4>We use this information about you to:</h4>
 Provide, maintain, and improve the service
 Research and develop new services
 Help protect the safety of our users, which can be enforcing our Terms of Service
