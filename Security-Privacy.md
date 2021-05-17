@@ -1,0 +1,21 @@
+We decided to make a terms-of-service document that outlined how personal and sensitive information about users is collected, stored and managed<br>
+<h1>What information collect</h1>
+Account Information: 
+If you create a Budokai account, you must provide a username and password. The username is public. The password and other personal account information like bio, profile, ranks in games are also stored. We will also store your user account preferences and settings. 
+Content You Submit: 
+We collect the content you submit to the Services. Your content may include text, images or links.
+
+We use this information about you to:
+Provide, maintain, and improve the service
+Research and develop new services
+Help protect the safety of our users, which can be enforcing our Terms of Service
+In the future, we can personalize the service toward the user based on profile.
+Information Collected by third parties: 
+Budokai will display some linked content via embeds. Like Twitch and Discord. Budokai will be able to load Twitch directly from this site so you don’t have to leave Budokai to see it. Budokai does not control how third-party services collect data when they serve you their content directly via embeds. Embedded is not covered by this privacy policy. 
+
+How We Protect Your Information: 
+We will set up HTTPS in the future, so when information is being transmitted it will be encrypted.
+We will set up Two-Factor Authentication in the future, so you can maintain the security of your account
+
+Contact Us: 
+If you have any questions about our Privacy Policy, contact us at TOS@Budokai.com
