@@ -16,8 +16,8 @@ We collect the content you submit to the Services. Your content may include text
 Budokai will display some linked content via embeds. Like Twitch and Discord. Budokai will be able<br> to load Twitch directly from this site so you don’t have to leave Budokai to see it. Budokai does not<br>control how third-party services collect data when they serve you their content directly via embeds.<br> Embedded is not covered by this privacy policy. 
 
 <h3>How We Protect Your Information: </h3>
-We will set up HTTPS in the future, so when information is being transmitted it will be encrypted.
+We will set up HTTPS in the future, so when information is being transmitted it will be encrypted.<br>
 We will set up Two-Factor Authentication in the future, so you can maintain the security of your account
 
-Contact Us: 
+<h3>Contact Us: </h3>
 If you have any questions about our Privacy Policy, contact us at TOS@Budokai.com
