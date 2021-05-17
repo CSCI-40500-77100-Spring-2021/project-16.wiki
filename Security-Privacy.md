@@ -17,7 +17,7 @@ We collect the content you submit to the Services. Your content may include text
 Budokai will display some linked content via embeds. Like Twitch and Discord. Budokai will be able<br> to load Twitch directly from this site so you don’t have to leave Budokai to see it. Budokai does not<br>control how third-party services collect data when they serve you their content directly via embeds.<br> Embedded is not covered by this privacy policy. 
 
 <h3>Monetization: </h3>
-Budokai will never store the payment information of its users. Tournament organizers are expected to provide prompt payout to their winners. Registrants will be provided refunds upon cancellation of their tournament entry.
+Budokai will never store the payment information of its users. Tournament organizers are expected to<br> provide prompt payout to their winners. Registrants will be provided refunds upon cancellation of their tournament entry.
 
 <h3>How We Protect Your Information: </h3>
 We will set up HTTPS in the future, so when information is being transmitted it will be encrypted.<br>
